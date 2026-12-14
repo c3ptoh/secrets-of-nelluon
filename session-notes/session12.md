@@ -1,3 +1,9 @@
+[Getting Started](http://c3ptoh.github.io/secrets-of-nelluon/getting-started)  
+[World Background](http://c3ptoh.github.io/secrets-of-nelluon/world-background)  
+[Session Notes](http://c3ptoh.github.io/secrets-of-nelluon/session-notes)
+
+# Session 12 - The Spiral of Release
+
 The party resumed their exploration of the underground passageways beneath Sector X, confronted by two oily, water-like creatures emerging from the turbulent pool.
 
 To Noranor, the creatures bore the faces and voices of Thalaen Rootwise, their childhood mentor, and Liora, their childhood friend from Verdantreach. Their words stirred painful feelings of guilt, abandonment, and inadequacy, questioning Noranor's decision to leave home and their ability to heal and protect others.
