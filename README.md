@@ -4,10 +4,11 @@
 [Session Notes](http://c3ptoh.github.io/secrets-of-nelluon/session-notes)
 
 # How to join our game
-- Foundry VTT link: [Secrets of Nelluon](http://67.172.201.236:30000/).
-- Zoom Meeting link: [Christine Toh's zoom meeting](https://jmu-edu.zoom.us/my/christinetoh).
+- DnD Beyond VTT link: [Secrets of Nelluon VTT](https://www.dndbeyond.com/games/6978028).
+- Dnd Beyond Campaign link: [Secrets of Nelluon Campaign](https://www.dndbeyond.com/campaigns/6978028).
 
 ### Updates
+- 12/14/2026: Uploaded Session 12 summary.
 - 12/12/2026: Uploaded Session 11 summary.
 - 9/27/2026: Uploaded Session 10 summary and Field Notes in Elmira's quarters from Session 1.
 - 11/1/2025: Added Session 0 summary.
